@@ -1,4 +1,4 @@
 # Tech-demo
 This is my first Git Repository
 <br>
-Author:Swapnil Raikwar
+Author:Swapnil Raikwar (Student)
